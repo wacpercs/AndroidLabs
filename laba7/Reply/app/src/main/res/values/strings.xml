@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Reply</string>
+    <string name="tab_inbox">Inbox</string>
+    <string name="tab_sent">Sent</string>
+    <string name="tab_drafts">Drafts</string>
+    <string name="tab_spam">Spam</string>
+    <string name="navigation_bottom">Bottom navigation</string>
+    <string name="navigation_rail">Navigation rail</string>
+    <string name="navigation_drawer">Navigation drawer</string>
+    <string name="navigation_back">Back</string>
+    <string name="reply">Reply</string>
+    <string name="reply_all">Reply all</string>
+    <string name="delete">Delete</string>
+
+    <string name="email_1_subject">Package shipped!</string>
+    <string name="email_1_body">Cucumber Mask Facial has shipped. Keep an eye out for a package to arrive between this Thursday and next Tuesday.</string>
+    <string name="email_2_subject">Brunch this weekend?</string>
+    <string name="email_2_body">I will be in your neighborhood doing errands and was hoping to catch you for a coffee this Saturday.</string>
+    <string name="email_3_subject">Bonjour from Paris</string>
+    <string name="email_3_body">Here are some great shots from my trip to Paris. Hope you are doing well!</string>
+    <string name="email_4_subject">High school reunion?</string>
+    <string name="email_4_body">Hi friends, I was at the grocery store and ran into our old classmate. Let us organize a meetup!</string>
+    <string name="email_5_subject">Draft: Project plan</string>
+    <string name="email_5_body">Initial notes for our next Android Jetpack Compose sprint and navigation refactoring.</string>
+    <string name="email_6_subject">Special offer inside!</string>
+    <string name="email_6_body">Congratulations! You won a free discount coupon for online shopping.</string>
+</resources>
