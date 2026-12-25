@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Information</string>
+    <string name="full_name">Никита Никитин</string>
+    <string name="title">Студент гр. ПИ-251</string>
+    <string name="phone">+7 (913) 482-17-64</string>
+    <string name="social">\@nikita_dev</string>
+    <string name="email">nikita.nikitin@example.com</string>
+</resources>
