@@ -1,0 +1,15 @@
+# Lab documentation / PDFs
+docs/
+**/docs/
+
+# Android / Gradle build outputs
+**/build/
+**/.gradle/
+.gradle/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
