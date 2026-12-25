@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tasks</string>
+    <string name="new_task">Новая задача</string>
+    <string name="edit_task">Редактировать задачу</string>
+    <string name="task_details">Детали задачи</string>
+    <string name="no_tasks">На выбранную дату задач нет</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="back">Назад</string>
+</resources>
